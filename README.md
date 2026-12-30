@@ -5,6 +5,8 @@ Working OpenCore EFI and setup notes for a Lenovo laptop running **macOS Tahoe 2
 > Status: **booting and usable** (graphics acceleration, audio, Wi-Fi/Bluetooth working).  
 > A few proof screenshots will be added to [`images/`](./images/).
 
+![About This Mac](./images/about-this-mac.png)
+
 ## Hardware
 
 | Item | Details |
@@ -45,7 +47,7 @@ Working OpenCore EFI and setup notes for a Lenovo laptop running **macOS Tahoe 2
 
 ## Proof / screenshots
 
-![About This Mac](./images/about-this-mac.png)
+More screenshots can be added to [`images/`](./images/).
 
 ## Credits / upstream
 
