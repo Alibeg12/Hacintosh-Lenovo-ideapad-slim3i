@@ -45,14 +45,7 @@ Working OpenCore EFI and setup notes for a Lenovo laptop running **macOS Tahoe 2
 
 ## Proof / screenshots
 
-Add screenshots to [`images/`](./images/) (e.g. "About This Mac", GPU Metal info, audio output device, Bluetooth connected).
-
-<!-- Example:
 ![About This Mac](./images/about-this-mac.png)
-![Graphics](./images/graphics-metal.png)
-![Audio](./images/audio-working.png)
-![Bluetooth](./images/bluetooth-working.png)
--->
 
 ## Credits / upstream
 
@@ -64,4 +57,3 @@ Add screenshots to [`images/`](./images/) (e.g. "About This Mac", GPU Metal info
 ## Disclaimer
 
 This EFI is tailored to this specific hardware. Use at your own risk, always keep a backup of your working EFI, and do not reuse SMBIOS serials.
-# Hacintosh-Lenovo-ideapad-slim3i
